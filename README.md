@@ -1,13 +1,39 @@
-# Nuxt Starter Template
+# Звонилка
 
-[![Nuxt UI](https://img.shields.io/badge/Made%20with-Nuxt%20UI-00DC82?logo=nuxt&labelColor=020420)](https://ui.nuxt.com)
+Веб-интерфейс для звонков прямо из браузера.
 
-Use this template to get started with [Nuxt UI](https://ui.nuxt.com) quickly.
+## Требования
 
-- [Live demo](https://starter-template.nuxt.dev/)
-- [Documentation](https://ui.nuxt.com/docs/getting-started/installation/nuxt)
+- [Bun](https://bun.sh) >= 1.0
 
-<a href="https://starter-template.nuxt.dev/" target="_blank">
+## Установка
+
+```bash
+bun install
+```
+
+## Разработка
+
+```bash
+bun run dev
+```
+
+Откроется на [http://localhost:3000](http://localhost:3000).
+
+> Flutter-приложение должно быть запущено на `http://localhost:58259/` — оно отобразится в плавающем контейнере при нажатии кнопки «Открыть звонилку».
+
+## Сборка
+
+```bash
+bun run build
+```
+
+## Превью продакшн-сборки
+
+```bash
+bun run preview
+```
+
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://ui.nuxt.com/assets/templates/nuxt/starter-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="https://ui.nuxt.com/assets/templates/nuxt/starter-light.png">
